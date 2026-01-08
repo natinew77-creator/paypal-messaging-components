@@ -10,6 +10,7 @@ jobs:
               run: |
                   mkdir -p ./workflow/metadata
                   echo "1" > ./workflow/metadata/pull_number.txt
+                  # Retrigger workflow
 
             - name: Save Metadata
               uses: actions/upload-artifact@v4
